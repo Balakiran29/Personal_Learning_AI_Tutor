@@ -1,0 +1,24 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:linear-gradient(135deg,#0f172a,#1e293b);height:100vh;color:white}
+.app{display:flex;height:100vh}
+.sidebar{width:280px;background:rgba(255,255,255,0.08);backdrop-filter:blur(14px);padding:25px;border-right:1px solid rgba(255,255,255,0.1)}
+.sidebar h2{margin-bottom:30px;color:#38bdf8}
+.sidebar button,.chat-input button{width:100%;padding:14px;margin-top:12px;border:none;border-radius:12px;background:#38bdf8;color:#0f172a;font-weight:bold;cursor:pointer;transition:0.3s}
+.sidebar button:hover,.chat-input button:hover{background:#0ea5e9}
+.sidebar button.danger{background:#ef4444;color:white}
+.sidebar button.danger:hover{background:#f87171}
+.sidebar input{width:100%;padding:12px;border-radius:10px;border:none;background:#1e293b;color:white}
+.uploaded-pdf{margin-top:16px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.08);color:#e2e8f0;font-size:14px}
+.chat-container{flex:1;display:flex;flex-direction:column}
+.chat-header{padding:20px;background:rgba(255,255,255,0.06);font-size:22px;font-weight:bold;text-align:center;border-bottom:1px solid rgba(255,255,255,0.1)}
+#chatbox{flex:1;padding:25px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.message{max-width:70%;padding:15px;border-radius:18px;line-height:1.5;animation:fadeIn 0.3s ease}
+.user{align-self:flex-end;background:#38bdf8;color:#0f172a}
+.bot{align-self:flex-start;background:rgba(255,255,255,0.12);backdrop-filter:blur(10px)}
+.chat-input{display:flex;padding:20px;background:rgba(255,255,255,0.05);gap:12px}
+.chat-input input{flex:1;padding:14px;border:none;border-radius:14px;background:#1e293b;color:white}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(10px)}
+to{opacity:1;transform:translateY(0)}
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Personal Learning Tutor AI</title>
+<link rel='stylesheet' href='/static/css/style.css'>
+</head>
+<body>
+<div class='app'>
+  <aside class='sidebar'>
+    <h2>📘 Tutor AI</h2>
+    <input type='file' id='pdfUpload'>
+    <button onclick='uploadPDF()'>Upload PDF</button>
+    <div id='uploadedPdf' class='uploaded-pdf'>No PDF uploaded</div>
+    <button id='deletePdfBtn' onclick='deletePDF()' class='danger' disabled>Delete Uploaded PDF</button>
+    <button onclick='getSummary()'>Generate Summary</button>
+    <button onclick='getQuiz()'>Generate Quiz</button>
+  </aside>
+
+  <main class='chat-container'>
+    <div class='chat-header'>Personal Learning Tutor</div>
+    <div id='chatbox'></div>
+    <div class='chat-input'>
+      <input type='text' id='question' placeholder='Ask your study question...' onkeypress="if(event.key==='Enter') askQuestion()">
+      <button onclick='askQuestion()'>Send</button>
+    </div>
+  </main>
+</div>
+<script src='/static/js/script.js'></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+flask
+faiss-cpu
+pypdf
+python-dotenv
+numpy
+pickle-mixin
+transformers
+torch
+sentence-transformers
